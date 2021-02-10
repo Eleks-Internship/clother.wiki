@@ -5,6 +5,12 @@ Examples:
 - feature/77-train_clothing_recognition_neural_network
 - bug/567-neural_network_cannot_find_brown_pants_on_some_people
 
+# Pull request
+
+Use work item number and short description.  
+Example:  
+#77 Train clothing recognition neural network
+
 # Code
 ## Comments
 
